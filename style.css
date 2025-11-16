@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: linear-gradient(155deg, rgb(230, 32, 65), rgb(51, 51, 244));
+}
+
+.todo-box {
+    background: rgb(252, 166, 5);
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.todo-box h2 {
+    margin-bottom: 15px;
+}
+
+#taskInput {
+    width: 70%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+button {
+    padding: 8px 12px;
+    border: none;
+    background: royalblue;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(4, 57, 109);
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+    padding: 0;
+}
+
+li {
+    background: #edeef1;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.delete {
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+
+.circle-check {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+    cursor: pointer;
+    position: relative;
+}
+
+.circle-check:checked::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 5px;
+    width: 10px;
+    height: 10px;
+    background-color: #1c0202;
+    border-radius: 50%;
+}
+
+
+.task-text.completed {
+    text-decoration: line-through;
+    color: gray;
+}
